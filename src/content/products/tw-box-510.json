@@ -1,0 +1,164 @@
+{
+  "published": true,
+  "order": 10,
+  "slug": "tw-box-510",
+  "model": "TW-BOX-510",
+  "cat": "industrial-pcs",
+  "art": "p-box",
+  "badge": "NEW",
+  "kind": {
+    "zh": "無風扇嵌入式電腦",
+    "en": "Fanless Embedded PC"
+  },
+  "summary": {
+    "zh": "TW-BOX-510 是一台寬溫無風扇嵌入式電腦，可在 -20°C 到 60°C 環境運作，支援 9–36V 寬電壓輸入，提供 4 個 COM 埠，適合產線控制與機台整合。",
+    "en": "The TW-BOX-510 is a wide-temperature fanless embedded PC that operates from -20°C to 60°C, accepts 9–36V DC input and provides four COM ports for production-line control and machine integration."
+  },
+  "key": [
+    {
+      "zh": "-20°C ~ 60°C 寬溫運作",
+      "en": "-20°C to 60°C operating temperature"
+    },
+    {
+      "zh": "4× COM、4× USB 3.2",
+      "en": "4× COM, 4× USB 3.2"
+    },
+    {
+      "zh": "9–36V 寬電壓輸入",
+      "en": "9–36V DC input"
+    },
+    {
+      "zh": "無風扇、無轉動零件",
+      "en": "Fanless, no moving parts"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "zh": "處理器",
+        "en": "Processor"
+      },
+      "value": {
+        "zh": "Intel® 第 12 代 Core™ i5（示範）",
+        "en": "Intel® 12th Gen Core™ i5 (sample)"
+      }
+    },
+    {
+      "label": {
+        "zh": "記憶體",
+        "en": "Memory"
+      },
+      "value": {
+        "zh": "DDR4 SO-DIMM，最高 32GB",
+        "en": "DDR4 SO-DIMM, up to 32GB"
+      }
+    },
+    {
+      "label": {
+        "zh": "儲存",
+        "en": "Storage"
+      },
+      "value": {
+        "zh": "1× M.2 2280 NVMe、1× 2.5 吋 SATA",
+        "en": "1× M.2 2280 NVMe, 1× 2.5\" SATA"
+      }
+    },
+    {
+      "label": {
+        "zh": "網路",
+        "en": "Ethernet"
+      },
+      "value": {
+        "zh": "2× 2.5GbE RJ45",
+        "en": "2× 2.5GbE RJ45"
+      }
+    },
+    {
+      "label": {
+        "zh": "I/O",
+        "en": "I/O"
+      },
+      "value": {
+        "zh": "4× COM（RS-232/422/485）、4× USB 3.2、2× HDMI",
+        "en": "4× COM (RS-232/422/485), 4× USB 3.2, 2× HDMI"
+      }
+    },
+    {
+      "label": {
+        "zh": "電源輸入",
+        "en": "Power Input"
+      },
+      "value": {
+        "zh": "9–36V DC",
+        "en": "9–36V DC"
+      }
+    },
+    {
+      "label": {
+        "zh": "工作溫度",
+        "en": "Operating Temp."
+      },
+      "value": {
+        "zh": "-20°C ~ 60°C",
+        "en": "-20°C to 60°C"
+      }
+    },
+    {
+      "label": {
+        "zh": "尺寸",
+        "en": "Dimensions"
+      },
+      "value": {
+        "zh": "200 × 150 × 60 mm",
+        "en": "200 × 150 × 60 mm"
+      }
+    },
+    {
+      "label": {
+        "zh": "安裝方式",
+        "en": "Mounting"
+      },
+      "value": {
+        "zh": "壁掛、DIN 導軌（選配）",
+        "en": "Wall mount, DIN rail (optional)"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "zh": "產線控制",
+      "en": "Production-line control"
+    },
+    {
+      "zh": "機台整合",
+      "en": "Machine integration"
+    },
+    {
+      "zh": "戶外機櫃",
+      "en": "Outdoor cabinets"
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "zh": "TW-BOX-510 可以在多高的溫度下運作？",
+        "en": "What temperature range does the TW-BOX-510 support?"
+      },
+      "a": {
+        "zh": "TW-BOX-510 的工作溫度為 -20°C 到 60°C，適合沒有空調的機櫃與工廠環境。",
+        "en": "The TW-BOX-510 operates from -20°C to 60°C, suitable for cabinets and factories without air conditioning."
+      }
+    },
+    {
+      "q": {
+        "zh": "可以客製 I/O 或作業系統嗎？",
+        "en": "Can the I/O or operating system be customized?"
+      },
+      "a": {
+        "zh": "可以。我們可依專案需求調整 COM 埠設定、預載 Windows IoT 或 Linux，並提供客製化標籤與包裝。",
+        "en": "Yes. We can adjust COM port settings, preload Windows IoT or Linux, and provide custom labels and packaging."
+      }
+    }
+  ],
+  "image": ""
+}

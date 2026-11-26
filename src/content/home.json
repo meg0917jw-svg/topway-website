@@ -1,0 +1,93 @@
+{
+  "title": {
+    "zh": "佳緯電子 TOPWAY｜工業電腦、嵌入式主機板與 OEM/ODM 客製化",
+    "en": "TOPWAY Electronics | Industrial PCs, Embedded Boards & OEM/ODM Design"
+  },
+  "desc": {
+    "zh": "佳緯電子科技（TOPWAY）位於新北市中和區，提供工業電腦、嵌入式主機板、觸控平板電腦、IoT 閘道器與 OEM/ODM 客製化設計，服務智慧製造、零售、交通與醫療產業。",
+    "en": "TOPWAY Electronics Technology, based in New Taipei City, Taiwan, supplies industrial PCs, embedded boards, panel PCs, IoT gateways and OEM/ODM design for manufacturing, retail, transportation and medical industries."
+  },
+  "eyebrow": "Industrial Computing · Taiwan",
+  "h1": {
+    "zh": "穩定運作的工業電腦與嵌入式系統",
+    "en": "Industrial computers and embedded systems built to run nonstop"
+  },
+  "lede": {
+    "zh": "佳緯電子是台灣的工業電子產品供應商，提供嵌入式主機板、無風扇工業電腦、觸控平板電腦、IoT 閘道器，以及從規格到量產的 OEM/ODM 客製化服務。",
+    "en": "TOPWAY Electronics is a Taiwan-based supplier of embedded boards, fanless industrial PCs, panel PCs and IoT gateways, with OEM/ODM design services from specification to mass production."
+  },
+  "cat_title": {
+    "zh": "產品分類",
+    "en": "Product Categories"
+  },
+  "cat_desc": {
+    "zh": "從主機板到整機系統，提供工業級電子產品與客製化設計。",
+    "en": "From boards to complete systems: industrial-grade electronics and custom design."
+  },
+  "feat_title": {
+    "zh": "精選產品",
+    "en": "Featured Products"
+  },
+  "sol_title": {
+    "zh": "產業解決方案",
+    "en": "Industry Solutions"
+  },
+  "sol_desc": {
+    "zh": "依照產業應用情境，整合硬體、軟體與服務。",
+    "en": "Hardware, software and services integrated for each industry."
+  },
+  "why_title": {
+    "zh": "為什麼選擇佳緯",
+    "en": "Why TOPWAY"
+  },
+  "why_desc": {
+    "zh": "從設計、生產到售後，一個窗口完成。",
+    "en": "Design, production and after-sales through a single contact."
+  },
+  "news_title": {
+    "zh": "最新消息",
+    "en": "Latest News"
+  },
+  "why": [
+    {
+      "title": {
+        "zh": "客製化設計",
+        "en": "Custom Engineering"
+      },
+      "desc": {
+        "zh": "從規格討論、電路設計到機構整合，配合您的產品需求調整。",
+        "en": "From specs to circuit and mechanical design, tailored to your product."
+      }
+    },
+    {
+      "title": {
+        "zh": "品質管控",
+        "en": "Quality Control"
+      },
+      "desc": {
+        "zh": "出貨前完整功能測試與燒機，確保現場穩定運作。",
+        "en": "Full functional testing and burn-in before every shipment."
+      }
+    },
+    {
+      "title": {
+        "zh": "長期供貨",
+        "en": "Long-term Supply"
+      },
+      "desc": {
+        "zh": "產品生命週期規劃，降低您更換平台的風險。",
+        "en": "Lifecycle planning that reduces your redesign risk."
+      }
+    },
+    {
+      "title": {
+        "zh": "在地技術支援",
+        "en": "Local Support"
+      },
+      "desc": {
+        "zh": "台灣在地工程團隊，以中文或英文快速回應技術問題。",
+        "en": "A Taiwan-based engineering team answering in Chinese or English."
+      }
+    }
+  ]
+}

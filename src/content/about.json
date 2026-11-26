@@ -1,0 +1,30 @@
+{
+  "title": {
+    "zh": "關於佳緯電子｜公司簡介",
+    "en": "About TOPWAY Electronics | Company Profile"
+  },
+  "desc": {
+    "zh": "佳緯電子科技股份有限公司（統一編號 47073904）位於新北市中和區，提供工業電腦、嵌入式主機板與 OEM/ODM 客製化設計服務。",
+    "en": "TOPWAY Electronics Technology Co., Ltd. is located in Zhonghe, New Taipei City, Taiwan, providing industrial PCs, embedded boards and OEM/ODM design services."
+  },
+  "h1": {
+    "zh": "關於佳緯電子",
+    "en": "About TOPWAY Electronics"
+  },
+  "answer": {
+    "zh": "佳緯電子科技股份有限公司（TOPWAY）是位於台灣新北市中和區的工業電子產品公司，提供嵌入式主機板、工業電腦、觸控平板電腦、IoT 閘道器與 OEM/ODM 客製化設計，關係企業為新景控股有限公司。",
+    "en": "TOPWAY Electronics Technology Co., Ltd. is an industrial electronics company in Zhonghe District, New Taipei City, Taiwan. It provides embedded boards, industrial PCs, panel PCs, IoT gateways and OEM/ODM design. Its affiliate is Hsin Ching Holding Co., Ltd."
+  },
+  "mission_h": {
+    "zh": "我們的理念",
+    "en": "Our Approach"
+  },
+  "mission": {
+    "zh": "我們相信工業設備最重要的是穩定。從規格討論開始，我們就把運作環境、供貨年限與後續維護一起考量，讓客戶的設備在現場長時間穩定運作。",
+    "en": "We believe stability matters most in industrial equipment. From the first specification discussion we plan for the operating environment, supply lifecycle and maintenance, so our customers' equipment runs reliably for years."
+  },
+  "facts_h": {
+    "zh": "公司資訊",
+    "en": "Company Facts"
+  }
+}

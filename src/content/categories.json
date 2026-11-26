@@ -1,0 +1,164 @@
+{
+  "categories": [
+    {
+      "slug": "embedded-boards",
+      "icon": "board",
+      "name": {
+        "zh": "嵌入式主機板",
+        "en": "Embedded Boards"
+      },
+      "short": {
+        "zh": "Mini-ITX、3.5 吋 SBC 與 COM 模組。",
+        "en": "Mini-ITX, 3.5\" SBCs and COM modules."
+      },
+      "answer": {
+        "zh": "嵌入式主機板是裝在設備內部、長時間運作的工業級主機板。佳緯電子提供 Mini-ITX、3.5 吋單板電腦（SBC）與 COM Express 模組，適合設備製造商整合到自家產品中。",
+        "en": "Embedded boards are industrial-grade motherboards built into equipment for continuous operation. TOPWAY offers Mini-ITX boards, 3.5\" single-board computers (SBCs) and COM Express modules for equipment makers to integrate into their products."
+      },
+      "subs": [
+        {
+          "zh": "Mini-ITX 主機板",
+          "en": "Mini-ITX Boards"
+        },
+        {
+          "zh": "3.5 吋 SBC",
+          "en": "3.5\" SBCs"
+        },
+        {
+          "zh": "COM Express 模組",
+          "en": "COM Express Modules"
+        }
+      ]
+    },
+    {
+      "slug": "industrial-pcs",
+      "icon": "pc",
+      "name": {
+        "zh": "無風扇工業電腦",
+        "en": "Fanless Industrial PCs"
+      },
+      "short": {
+        "zh": "寬溫、防震，適合 24 小時運作。",
+        "en": "Wide-temp and shock-resistant for 24/7 use."
+      },
+      "answer": {
+        "zh": "無風扇工業電腦以機殼散熱取代風扇，沒有會磨損的轉動零件，能在粉塵、震動與高低溫環境中長時間運作，常用於產線控制、機台與戶外設備。",
+        "en": "Fanless industrial PCs use the enclosure as a heatsink instead of a fan. With no moving parts to wear out, they run continuously in dusty, vibrating and hot or cold environments such as production lines, machines and outdoor cabinets."
+      },
+      "subs": [
+        {
+          "zh": "無風扇嵌入式電腦",
+          "en": "Fanless Embedded PCs"
+        },
+        {
+          "zh": "機架式工業電腦",
+          "en": "Rackmount IPCs"
+        }
+      ]
+    },
+    {
+      "slug": "edge-ai",
+      "icon": "ai",
+      "name": {
+        "zh": "邊緣 AI 運算",
+        "en": "Edge AI Computing"
+      },
+      "short": {
+        "zh": "搭載 GPU / NPU 的影像推論平台。",
+        "en": "GPU / NPU platforms for vision inference."
+      },
+      "answer": {
+        "zh": "邊緣 AI 運算平台在現場直接執行 AI 模型推論，不必把影像傳回雲端，可降低延遲與頻寬成本，適合機器視覺檢測、影像監控與車牌辨識。",
+        "en": "Edge AI platforms run AI inference on site instead of sending video to the cloud, cutting latency and bandwidth costs. They suit machine-vision inspection, video analytics and license plate recognition."
+      },
+      "subs": [
+        {
+          "zh": "GPU 邊緣運算平台",
+          "en": "GPU Edge Platforms"
+        },
+        {
+          "zh": "NPU 推論模組",
+          "en": "NPU Inference Modules"
+        }
+      ]
+    },
+    {
+      "slug": "panel-pcs",
+      "icon": "panel",
+      "name": {
+        "zh": "觸控平板電腦與顯示器",
+        "en": "Panel PCs & Displays"
+      },
+      "short": {
+        "zh": "前面板防水、高亮度觸控螢幕。",
+        "en": "IP-rated fronts and high-brightness touch."
+      },
+      "answer": {
+        "zh": "工業觸控平板電腦把電腦與觸控螢幕整合在一起，前面板具防水防塵等級，常用於機台人機介面（HMI）、自助服務機與產線看板。",
+        "en": "Industrial panel PCs combine a computer and touchscreen in one unit with a water- and dust-rated front panel. They are used as machine HMIs, self-service kiosks and production dashboards."
+      },
+      "subs": [
+        {
+          "zh": "工業觸控平板電腦",
+          "en": "Panel PCs"
+        },
+        {
+          "zh": "工業顯示器",
+          "en": "Industrial Monitors"
+        }
+      ]
+    },
+    {
+      "slug": "iot-gateways",
+      "icon": "iot",
+      "name": {
+        "zh": "IoT 閘道器與網通",
+        "en": "IoT Gateways & Networking"
+      },
+      "short": {
+        "zh": "多協定連網，串接現場設備與雲端。",
+        "en": "Multi-protocol links from field devices to the cloud."
+      },
+      "answer": {
+        "zh": "工業 IoT 閘道器負責把現場設備（PLC、感測器、電表）的資料轉換成網路通訊協定並上傳到系統或雲端，支援 Modbus、MQTT 等常見協定。",
+        "en": "Industrial IoT gateways collect data from field devices such as PLCs, sensors and meters, convert protocols and send it to on-premise systems or the cloud, supporting common protocols like Modbus and MQTT."
+      },
+      "subs": [
+        {
+          "zh": "IoT 閘道器",
+          "en": "IoT Gateways"
+        },
+        {
+          "zh": "工業交換器",
+          "en": "Industrial Switches"
+        }
+      ]
+    },
+    {
+      "slug": "oem-odm",
+      "icon": "custom",
+      "name": {
+        "zh": "OEM / ODM 客製化",
+        "en": "OEM / ODM Design"
+      },
+      "short": {
+        "zh": "主機板、機構、線材一站整合。",
+        "en": "Boards, enclosures and cables in one place."
+      },
+      "answer": {
+        "zh": "OEM/ODM 客製化服務依照客戶的規格設計與生產專屬產品，包含電路板設計、機構外殼、線材與韌體設定，從打樣到量產由同一個團隊負責。",
+        "en": "OEM/ODM services design and manufacture products to the customer's specification, covering circuit boards, enclosures, cabling and firmware, with one team from prototype to mass production."
+      },
+      "subs": [
+        {
+          "zh": "OEM / ODM 設計",
+          "en": "OEM / ODM Design"
+        },
+        {
+          "zh": "線材與機構件",
+          "en": "Cables & Mechanicals"
+        }
+      ]
+    }
+  ]
+}

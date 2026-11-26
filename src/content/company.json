@@ -1,0 +1,36 @@
+{
+  "name": {
+    "zh": "佳緯電子科技股份有限公司",
+    "en": "TOPWAY Electronics Technology Co., Ltd."
+  },
+  "short": {
+    "zh": "佳緯電子",
+    "en": "TOPWAY"
+  },
+  "affiliate": {
+    "zh": "新景控股有限公司",
+    "en": "Hsin Ching Holding Co., Ltd."
+  },
+  "tel": "+886-2-8227-9266",
+  "fax": "+886-2-8227-8020",
+  "email": "",
+  "tax_id": "47073904",
+  "street": {
+    "zh": "中正路716號2樓之4",
+    "en": "2F-4, No. 716, Zhongzheng Rd."
+  },
+  "district": {
+    "zh": "中和區",
+    "en": "Zhonghe Dist."
+  },
+  "city": {
+    "zh": "新北市",
+    "en": "New Taipei City"
+  },
+  "postal": "23552",
+  "country": "TW",
+  "full_addr": {
+    "zh": "23552 新北市中和區中正路716號2樓之4",
+    "en": "2F-4, No. 716, Zhongzheng Rd., Zhonghe Dist., New Taipei City 23552, Taiwan"
+  }
+}

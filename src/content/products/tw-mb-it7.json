@@ -1,0 +1,154 @@
+{
+  "published": true,
+  "order": 20,
+  "slug": "tw-mb-it7",
+  "model": "TW-MB-IT7",
+  "cat": "embedded-boards",
+  "art": "p-board",
+  "badge": "",
+  "kind": {
+    "zh": "Mini-ITX 工業主機板",
+    "en": "Mini-ITX Industrial Board"
+  },
+  "summary": {
+    "zh": "TW-MB-IT7 是一片 Mini-ITX 工業主機板，提供雙 2.5GbE 網路與 M.2 擴充槽，並承諾 7 年長期供貨，適合設備製造商作為產品核心平台。",
+    "en": "The TW-MB-IT7 is a Mini-ITX industrial motherboard with dual 2.5GbE LAN, M.2 expansion and a 7-year supply commitment, designed as a core platform for equipment makers."
+  },
+  "key": [
+    {
+      "zh": "Mini-ITX 170 × 170 mm",
+      "en": "Mini-ITX 170 × 170 mm"
+    },
+    {
+      "zh": "雙 2.5GbE 網路",
+      "en": "Dual 2.5GbE LAN"
+    },
+    {
+      "zh": "M.2 Key M / Key E",
+      "en": "M.2 Key M / Key E"
+    },
+    {
+      "zh": "7 年長期供貨",
+      "en": "7-year longevity"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "zh": "規格",
+        "en": "Form Factor"
+      },
+      "value": {
+        "zh": "Mini-ITX（170 × 170 mm）",
+        "en": "Mini-ITX (170 × 170 mm)"
+      }
+    },
+    {
+      "label": {
+        "zh": "處理器",
+        "en": "Processor"
+      },
+      "value": {
+        "zh": "Intel® Core™ 系列（示範）",
+        "en": "Intel® Core™ series (sample)"
+      }
+    },
+    {
+      "label": {
+        "zh": "記憶體",
+        "en": "Memory"
+      },
+      "value": {
+        "zh": "2× DDR4 SO-DIMM，最高 64GB",
+        "en": "2× DDR4 SO-DIMM, up to 64GB"
+      }
+    },
+    {
+      "label": {
+        "zh": "擴充",
+        "en": "Expansion"
+      },
+      "value": {
+        "zh": "1× PCIe x16、M.2 Key M、M.2 Key E",
+        "en": "1× PCIe x16, M.2 Key M, M.2 Key E"
+      }
+    },
+    {
+      "label": {
+        "zh": "網路",
+        "en": "Ethernet"
+      },
+      "value": {
+        "zh": "2× 2.5GbE",
+        "en": "2× 2.5GbE"
+      }
+    },
+    {
+      "label": {
+        "zh": "顯示輸出",
+        "en": "Display"
+      },
+      "value": {
+        "zh": "HDMI、DisplayPort、LVDS / eDP",
+        "en": "HDMI, DisplayPort, LVDS / eDP"
+      }
+    },
+    {
+      "label": {
+        "zh": "工作溫度",
+        "en": "Operating Temp."
+      },
+      "value": {
+        "zh": "0°C ~ 60°C",
+        "en": "0°C to 60°C"
+      }
+    },
+    {
+      "label": {
+        "zh": "供貨承諾",
+        "en": "Longevity"
+      },
+      "value": {
+        "zh": "7 年",
+        "en": "7 years"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "zh": "醫療設備",
+      "en": "Medical devices"
+    },
+    {
+      "zh": "自助服務機",
+      "en": "Kiosks"
+    },
+    {
+      "zh": "工業自動化",
+      "en": "Industrial automation"
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "zh": "什麼是 Mini-ITX？",
+        "en": "What is Mini-ITX?"
+      },
+      "a": {
+        "zh": "Mini-ITX 是 170 × 170 mm 的標準主機板尺寸，體積小且通用，容易找到相容的機殼與電源。",
+        "en": "Mini-ITX is a standard 170 × 170 mm motherboard size. It is compact and widely supported by enclosures and power supplies."
+      }
+    },
+    {
+      "q": {
+        "zh": "長期供貨是什麼意思？",
+        "en": "What does long-term supply mean?"
+      },
+      "a": {
+        "zh": "長期供貨代表同一型號在承諾期間內持續生產並控管版本變更，讓您的產品不必頻繁重新驗證。",
+        "en": "Long-term supply means the same model stays in production with controlled revisions for the committed period, so you do not need to requalify your product often."
+      }
+    }
+  ],
+  "image": ""
+}

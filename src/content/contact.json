@@ -1,0 +1,80 @@
+{
+  "title": {
+    "zh": "聯絡我們｜詢價與技術諮詢",
+    "en": "Contact Us | Quotes & Technical Inquiries"
+  },
+  "desc": {
+    "zh": "聯絡佳緯電子：電話 +886-2-8227-9266，地址新北市中和區中正路716號2樓之4。線上填寫詢價表單，2 個工作天內回覆。",
+    "en": "Contact TOPWAY Electronics: +886-2-8227-9266, 2F-4, No. 716, Zhongzheng Rd., Zhonghe, New Taipei City. Submit an inquiry and we reply within 2 business days."
+  },
+  "h1": {
+    "zh": "聯絡我們",
+    "en": "Contact Us"
+  },
+  "answer": {
+    "zh": "您可以撥打 +886-2-8227-9266，或填寫下方表單與佳緯電子聯絡，我們會在 2 個工作天內回覆詢價與技術問題。",
+    "en": "Call +886-2-8227-9266 or fill in the form below. We reply to quotes and technical questions within 2 business days."
+  },
+  "form_h": {
+    "zh": "線上詢價表單",
+    "en": "Inquiry Form"
+  },
+  "f_name": {
+    "zh": "姓名",
+    "en": "Name"
+  },
+  "f_company": {
+    "zh": "公司名稱",
+    "en": "Company"
+  },
+  "f_email": {
+    "zh": "Email",
+    "en": "Email"
+  },
+  "f_phone": {
+    "zh": "電話",
+    "en": "Phone"
+  },
+  "f_topic": {
+    "zh": "詢問類別",
+    "en": "Topic"
+  },
+  "topics": [
+    {
+      "zh": "產品詢價",
+      "en": "Product quote"
+    },
+    {
+      "zh": "OEM / ODM 客製化",
+      "en": "OEM / ODM project"
+    },
+    {
+      "zh": "技術支援",
+      "en": "Technical support"
+    },
+    {
+      "zh": "維修 / RMA",
+      "en": "Repair / RMA"
+    },
+    {
+      "zh": "其他",
+      "en": "Other"
+    }
+  ],
+  "f_msg": {
+    "zh": "需求說明（型號、數量、應用情境）",
+    "en": "Details (model, quantity, application)"
+  },
+  "f_send": {
+    "zh": "送出",
+    "en": "Send"
+  },
+  "f_ok": {
+    "zh": "感謝您的來信",
+    "en": "Thank you for your message"
+  },
+  "thanks_msg": {
+    "zh": "我們已收到您的詢問，會在 2 個工作天內回覆。如有急事，歡迎直接來電 +886-2-8227-9266。",
+    "en": "We have received your inquiry and will reply within 2 business days. For urgent matters, please call +886-2-8227-9266."
+  }
+}

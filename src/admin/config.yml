@@ -1,0 +1,2710 @@
+# 此檔由 src/tools/make_cms_config.py 自動產生，請勿直接修改。
+{
+  "backend": {
+    "name": "github",
+    "repo": "meg0917jw-svg/topway-website",
+    "branch": "main",
+    "commit_messages": {
+      "create": "新增 {{collection}}：{{slug}}",
+      "update": "修改 {{collection}}：{{slug}}",
+      "delete": "刪除 {{collection}}：{{slug}}",
+      "uploadMedia": "上傳圖片 {{path}}",
+      "deleteMedia": "刪除圖片 {{path}}"
+    }
+  },
+  "locale": "zh_Hant",
+  "logo_url": "/assets/logo.png",
+  "media_folder": "src/assets/uploads",
+  "public_folder": "/assets/uploads",
+  "slug": {
+    "encoding": "ascii",
+    "clean_accents": true,
+    "sanitize_replacement": "-"
+  },
+  "local_backend": true,
+  "collections": [
+    {
+      "name": "products",
+      "label": "產品",
+      "label_singular": "產品",
+      "description": "新增、修改或隱藏產品。存檔後約 1–2 分鐘網站會自動更新。",
+      "folder": "src/content/products",
+      "extension": "json",
+      "format": "json",
+      "create": true,
+      "delete": true,
+      "slug": "{{fields.slug}}",
+      "identifier_field": "model",
+      "summary": "{{model}}｜{{fields.kind.zh}}",
+      "sortable_fields": [
+        "order",
+        "model"
+      ],
+      "editor": {
+        "preview": false
+      },
+      "fields": [
+        {
+          "name": "published",
+          "label": "顯示在網站上",
+          "widget": "boolean",
+          "default": true,
+          "hint": "取消勾選可暫時隱藏這個產品，不用刪除。"
+        },
+        {
+          "name": "model",
+          "label": "型號",
+          "widget": "string",
+          "required": true,
+          "hint": "例如 TW-BOX-510"
+        },
+        {
+          "name": "slug",
+          "label": "網址代碼",
+          "widget": "string",
+          "required": true,
+          "pattern": [
+            "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "只能用英文小寫、數字和 -（例如 tw-box-520）"
+          ],
+          "hint": "網址名稱，例如 tw-box-520 → /products/tw-box-520.html。只能用英文小寫、數字和 -。上線後請不要修改，否則舊網址會失效。"
+        },
+        {
+          "name": "cat",
+          "label": "產品分類",
+          "widget": "relation",
+          "collection": "catalog",
+          "file": "categories",
+          "search_fields": [
+            "categories.*.name.zh"
+          ],
+          "value_field": "categories.*.slug",
+          "display_fields": [
+            "categories.*.name.zh"
+          ]
+        },
+        {
+          "name": "kind",
+          "label": "產品類型",
+          "widget": "object",
+          "collapsed": false,
+          "summary": "{{fields.zh}}",
+          "fields": [
+            {
+              "name": "zh",
+              "label": "中文",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "string",
+              "required": true
+            }
+          ],
+          "hint": "例如：無風扇嵌入式電腦"
+        },
+        {
+          "name": "order",
+          "label": "排列順序",
+          "widget": "number",
+          "value_type": "int",
+          "default": 100,
+          "hint": "數字小的排前面，例如 10、20、30。"
+        },
+        {
+          "name": "badge",
+          "label": "角標",
+          "widget": "string",
+          "required": false,
+          "hint": "例如 NEW，不需要請留空。"
+        },
+        {
+          "name": "image",
+          "label": "產品照片",
+          "widget": "image",
+          "required": false,
+          "choose_url": false,
+          "media_library": {
+            "config": {
+              "max_file_size": 800000
+            }
+          },
+          "hint": "建議白底、橫式 4:3、JPG 或 WebP、800 KB 以下。沒放照片會顯示下面選的插圖。"
+        },
+        {
+          "name": "art",
+          "label": "沒有照片時的插圖",
+          "widget": "select",
+          "options": [
+            {
+              "label": "主機盒",
+              "value": "p-box"
+            },
+            {
+              "label": "主機板",
+              "value": "p-board"
+            },
+            {
+              "label": "觸控平板",
+              "value": "p-panel"
+            },
+            {
+              "label": "閘道器",
+              "value": "p-gw"
+            }
+          ],
+          "default": "p-box"
+        },
+        {
+          "name": "summary",
+          "label": "產品簡介",
+          "widget": "object",
+          "collapsed": false,
+          "summary": "{{fields.zh}}",
+          "fields": [
+            {
+              "name": "zh",
+              "label": "中文",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "text",
+              "required": true
+            }
+          ],
+          "hint": "第一句請直接說明「型號 + 是什麼產品 + 最大特點」，Google 和 AI 搜尋會引用。"
+        },
+        {
+          "name": "key",
+          "label": "產品特色",
+          "widget": "list",
+          "summary": "{{fields.zh}}",
+          "fields": [
+            {
+              "name": "zh",
+              "label": "中文",
+              "widget": "string"
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "string"
+            }
+          ],
+          "hint": "3–5 點重點，第一點會出現在網頁標題。"
+        },
+        {
+          "name": "specs",
+          "label": "規格表",
+          "widget": "list",
+          "summary": "{{fields.label.zh}}",
+          "fields": [
+            {
+              "name": "label",
+              "label": "項目",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "value",
+              "label": "內容",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "apps",
+          "label": "應用領域",
+          "widget": "list",
+          "summary": "{{fields.zh}}",
+          "fields": [
+            {
+              "name": "zh",
+              "label": "中文",
+              "widget": "string"
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "string"
+            }
+          ]
+        },
+        {
+          "name": "faq",
+          "label": "常見問題",
+          "widget": "list",
+          "summary": "{{fields.q.zh}}",
+          "fields": [
+            {
+              "name": "q",
+              "label": "問題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "a",
+              "label": "回答",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ]
+            }
+          ],
+          "hint": "每一題請用完整句子回答，AI 搜尋會直接引用。"
+        }
+      ]
+    },
+    {
+      "name": "news",
+      "label": "新聞與活動",
+      "label_singular": "消息",
+      "description": "最新的消息會自動排在最上面，首頁顯示最新 3 則。",
+      "folder": "src/content/news",
+      "extension": "json",
+      "format": "json",
+      "create": true,
+      "delete": true,
+      "slug": "{{year}}-{{month}}-{{day}}-{{hour}}{{minute}}{{second}}",
+      "identifier_field": "date",
+      "summary": "{{date}}｜{{fields.title.zh}}",
+      "sortable_fields": [
+        "date"
+      ],
+      "editor": {
+        "preview": false
+      },
+      "fields": [
+        {
+          "name": "published",
+          "label": "顯示在網站上",
+          "widget": "boolean",
+          "default": true
+        },
+        {
+          "name": "date",
+          "label": "日期",
+          "widget": "datetime",
+          "format": "YYYY-MM-DD",
+          "date_format": "YYYY-MM-DD",
+          "time_format": false,
+          "picker_utc": true
+        },
+        {
+          "name": "type",
+          "label": "類型",
+          "widget": "select",
+          "default": "press",
+          "options": [
+            {
+              "label": "公司新聞 / 產品",
+              "value": "press"
+            },
+            {
+              "label": "活動 / 展覽",
+              "value": "ev"
+            }
+          ]
+        },
+        {
+          "name": "tag",
+          "label": "標籤文字",
+          "widget": "object",
+          "collapsed": false,
+          "summary": "{{fields.zh}}",
+          "fields": [
+            {
+              "name": "zh",
+              "label": "中文",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "string",
+              "required": true
+            }
+          ],
+          "hint": "例如：公司新聞、產品、活動"
+        },
+        {
+          "name": "title",
+          "label": "標題",
+          "widget": "object",
+          "collapsed": false,
+          "summary": "{{fields.zh}}",
+          "fields": [
+            {
+              "name": "zh",
+              "label": "中文",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "body",
+          "label": "內容",
+          "widget": "object",
+          "collapsed": false,
+          "summary": "{{fields.zh}}",
+          "fields": [
+            {
+              "name": "zh",
+              "label": "中文",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "text",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "catalog",
+      "label": "產品分類與解決方案",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "categories",
+          "label": "產品分類",
+          "file": "src/content/categories.json",
+          "fields": [
+            {
+              "name": "categories",
+              "label": "產品分類",
+              "widget": "list",
+              "summary": "{{fields.name.zh}}",
+              "fields": [
+                {
+                  "name": "slug",
+                  "label": "網址代碼",
+                  "widget": "string",
+                  "required": true,
+                  "pattern": [
+                    "^[a-z0-9]+(-[a-z0-9]+)*$",
+                    "只能用英文小寫、數字和 -（例如 tw-box-520）"
+                  ],
+                  "hint": "網址名稱，例如 tw-box-520 → /products/tw-box-520.html。只能用英文小寫、數字和 -。上線後請不要修改，否則舊網址會失效。"
+                },
+                {
+                  "name": "icon",
+                  "label": "圖示",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "主機板",
+                      "value": "board"
+                    },
+                    {
+                      "label": "電腦",
+                      "value": "pc"
+                    },
+                    {
+                      "label": "AI 晶片",
+                      "value": "ai"
+                    },
+                    {
+                      "label": "平板",
+                      "value": "panel"
+                    },
+                    {
+                      "label": "連網",
+                      "value": "iot"
+                    },
+                    {
+                      "label": "客製化",
+                      "value": "custom"
+                    }
+                  ]
+                },
+                {
+                  "name": "name",
+                  "label": "分類名稱",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "string",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "name": "short",
+                  "label": "一句話說明",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "string",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "name": "answer",
+                  "label": "開頭摘要",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "text",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text",
+                      "required": true
+                    }
+                  ],
+                  "hint": "第一句直接回答「這是什麼」，Google 與 AI 搜尋最常引用這一段。"
+                },
+                {
+                  "name": "subs",
+                  "label": "子分類",
+                  "widget": "list",
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "solutions",
+          "label": "解決方案",
+          "file": "src/content/solutions.json",
+          "fields": [
+            {
+              "name": "solutions",
+              "label": "解決方案",
+              "widget": "list",
+              "summary": "{{fields.name.zh}}",
+              "fields": [
+                {
+                  "name": "slug",
+                  "label": "網址代碼",
+                  "widget": "string",
+                  "required": true,
+                  "pattern": [
+                    "^[a-z0-9]+(-[a-z0-9]+)*$",
+                    "只能用英文小寫、數字和 -（例如 tw-box-520）"
+                  ],
+                  "hint": "網址名稱，例如 tw-box-520 → /products/tw-box-520.html。只能用英文小寫、數字和 -。上線後請不要修改，否則舊網址會失效。"
+                },
+                {
+                  "name": "art",
+                  "label": "插圖",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "主機盒",
+                      "value": "p-box"
+                    },
+                    {
+                      "label": "主機板",
+                      "value": "p-board"
+                    },
+                    {
+                      "label": "觸控平板",
+                      "value": "p-panel"
+                    },
+                    {
+                      "label": "閘道器",
+                      "value": "p-gw"
+                    }
+                  ]
+                },
+                {
+                  "name": "name",
+                  "label": "產業名稱",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "string",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "name": "h1",
+                  "label": "頁面大標題",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "text",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "name": "answer",
+                  "label": "開頭摘要",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "text",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text",
+                      "required": true
+                    }
+                  ],
+                  "hint": "第一句直接回答「這是什麼」，Google 與 AI 搜尋最常引用這一段。"
+                },
+                {
+                  "name": "challenge",
+                  "label": "客戶面臨的問題",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "text",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "name": "points",
+                  "label": "方案重點",
+                  "widget": "list",
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "products",
+                  "label": "推薦產品",
+                  "widget": "relation",
+                  "collection": "products",
+                  "multiple": true,
+                  "search_fields": [
+                    "model"
+                  ],
+                  "value_field": "slug",
+                  "display_fields": [
+                    "model"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pages",
+      "label": "頁面文字",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "home",
+          "label": "首頁",
+          "file": "src/content/home.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "網頁標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "顯示在 Google 搜尋結果與瀏覽器分頁上，中文建議 35 字以內。"
+            },
+            {
+              "name": "desc",
+              "label": "網頁描述",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ],
+              "hint": "Google 搜尋結果標題下方的說明文字，建議 80–150 字。"
+            },
+            {
+              "name": "eyebrow",
+              "label": "大標題上方小字（英文）",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "h1",
+              "label": "頁面大標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "每頁只有一個大標題，請直接寫出這頁的主題。"
+            },
+            {
+              "name": "lede",
+              "label": "大標題下方說明",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "cat_title",
+              "label": "「產品分類」區塊標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "cat_desc",
+              "label": "「產品分類」區塊說明",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "feat_title",
+              "label": "「精選產品」區塊標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "sol_title",
+              "label": "「產業解決方案」區塊標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "sol_desc",
+              "label": "「產業解決方案」區塊說明",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "why_title",
+              "label": "「為什麼選擇佳緯」區塊標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "why_desc",
+              "label": "「為什麼選擇佳緯」區塊說明",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "news_title",
+              "label": "「最新消息」區塊標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "why",
+              "label": "選擇佳緯的理由（4 項）",
+              "widget": "list",
+              "summary": "{{fields.title.zh}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "標題",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "string",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "name": "desc",
+                  "label": "說明",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "text",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text",
+                      "required": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "about",
+          "label": "關於佳緯",
+          "file": "src/content/about.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "網頁標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "顯示在 Google 搜尋結果與瀏覽器分頁上，中文建議 35 字以內。"
+            },
+            {
+              "name": "desc",
+              "label": "網頁描述",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ],
+              "hint": "Google 搜尋結果標題下方的說明文字，建議 80–150 字。"
+            },
+            {
+              "name": "h1",
+              "label": "頁面大標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "每頁只有一個大標題，請直接寫出這頁的主題。"
+            },
+            {
+              "name": "answer",
+              "label": "開頭摘要",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ],
+              "hint": "第一句直接回答「這是什麼」，Google 與 AI 搜尋最常引用這一段。"
+            },
+            {
+              "name": "mission_h",
+              "label": "「理念」小標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "mission",
+              "label": "理念內容",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "facts_h",
+              "label": "「公司資訊」小標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "support",
+          "label": "技術支援",
+          "file": "src/content/support.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "網頁標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "顯示在 Google 搜尋結果與瀏覽器分頁上，中文建議 35 字以內。"
+            },
+            {
+              "name": "desc",
+              "label": "網頁描述",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ],
+              "hint": "Google 搜尋結果標題下方的說明文字，建議 80–150 字。"
+            },
+            {
+              "name": "h1",
+              "label": "頁面大標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "每頁只有一個大標題，請直接寫出這頁的主題。"
+            },
+            {
+              "name": "answer",
+              "label": "開頭摘要",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ],
+              "hint": "第一句直接回答「這是什麼」，Google 與 AI 搜尋最常引用這一段。"
+            },
+            {
+              "name": "rma_h",
+              "label": "「維修流程」小標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "rma",
+              "label": "維修流程步驟",
+              "widget": "list",
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text"
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                }
+              ],
+              "hint": "依順序列出，可新增或刪除步驟。"
+            },
+            {
+              "name": "faq",
+              "label": "常見問題",
+              "widget": "list",
+              "summary": "{{fields.q.zh}}",
+              "fields": [
+                {
+                  "name": "q",
+                  "label": "問題",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "string",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "name": "a",
+                  "label": "回答",
+                  "widget": "object",
+                  "collapsed": false,
+                  "summary": "{{fields.zh}}",
+                  "fields": [
+                    {
+                      "name": "zh",
+                      "label": "中文",
+                      "widget": "text",
+                      "required": true
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text",
+                      "required": true
+                    }
+                  ]
+                }
+              ],
+              "hint": "每一題請用完整句子回答，AI 搜尋會直接引用。"
+            }
+          ]
+        },
+        {
+          "name": "contact",
+          "label": "聯絡我們",
+          "file": "src/content/contact.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "網頁標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "顯示在 Google 搜尋結果與瀏覽器分頁上，中文建議 35 字以內。"
+            },
+            {
+              "name": "desc",
+              "label": "網頁描述",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ],
+              "hint": "Google 搜尋結果標題下方的說明文字，建議 80–150 字。"
+            },
+            {
+              "name": "h1",
+              "label": "頁面大標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "每頁只有一個大標題，請直接寫出這頁的主題。"
+            },
+            {
+              "name": "answer",
+              "label": "開頭摘要",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ],
+              "hint": "第一句直接回答「這是什麼」，Google 與 AI 搜尋最常引用這一段。"
+            },
+            {
+              "name": "form_h",
+              "label": "表單標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "f_name",
+              "label": "表單：姓名",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "f_company",
+              "label": "表單：公司名稱",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "f_email",
+              "label": "表單：Email",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "f_phone",
+              "label": "表單：電話",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "f_topic",
+              "label": "表單：詢問類別",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "topics",
+              "label": "詢問類別選項",
+              "widget": "list",
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string"
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "f_msg",
+              "label": "表單：需求說明",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "f_send",
+              "label": "表單：送出按鈕",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "f_ok",
+              "label": "送出後感謝頁標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "thanks_msg",
+              "label": "送出後感謝頁說明",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "privacy",
+          "label": "隱私權政策",
+          "file": "src/content/privacy.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "網頁標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "顯示在 Google 搜尋結果與瀏覽器分頁上，中文建議 35 字以內。"
+            },
+            {
+              "name": "h1",
+              "label": "頁面大標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "每頁只有一個大標題，請直接寫出這頁的主題。"
+            },
+            {
+              "name": "body",
+              "label": "內容段落",
+              "widget": "list",
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text"
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "label": "公司資料與網站設定",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "company",
+          "label": "公司資料（電話、地址）",
+          "file": "src/content/company.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "公司全名",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "short",
+              "label": "公司簡稱",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "affiliate",
+              "label": "關係企業",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "tel",
+              "label": "電話",
+              "widget": "string",
+              "required": false,
+              "hint": "格式：+886-2-xxxx-xxxx"
+            },
+            {
+              "name": "fax",
+              "label": "傳真",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "email",
+              "label": "公司 Email",
+              "widget": "string",
+              "required": false,
+              "hint": "會顯示在聯絡頁，可留空。"
+            },
+            {
+              "name": "tax_id",
+              "label": "統一編號",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "street",
+              "label": "地址：路名門牌",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "district",
+              "label": "地址：區",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "city",
+              "label": "地址：縣市",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "postal",
+              "label": "郵遞區號",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "country",
+              "label": "國家代碼",
+              "widget": "string",
+              "required": false,
+              "hint": "台灣請填 TW"
+            },
+            {
+              "name": "full_addr",
+              "label": "完整地址",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "hint": "要和 Google 商家檔案上的地址完全一致。"
+            }
+          ]
+        },
+        {
+          "name": "settings",
+          "label": "網站設定",
+          "file": "src/content/settings.json",
+          "fields": [
+            {
+              "name": "site_url",
+              "label": "正式網域",
+              "widget": "string",
+              "required": false,
+              "hint": "例如 https://www.topway.com.tw（開頭要有 https://，結尾不要加 /）。還沒有網域請留空，會自動使用 Netlify 網址。"
+            },
+            {
+              "name": "show_sample_note",
+              "label": "頁尾顯示「示範資料」提示",
+              "widget": "boolean",
+              "default": true,
+              "hint": "產品與新聞都換成真實資料後，請取消勾選。"
+            },
+            {
+              "name": "updated",
+              "label": "內容最後更新日期",
+              "required": false,
+              "hint": "留空會自動使用網站更新當天的日期。",
+              "widget": "datetime",
+              "format": "YYYY-MM-DD",
+              "date_format": "YYYY-MM-DD",
+              "time_format": false,
+              "picker_utc": true
+            }
+          ]
+        },
+        {
+          "name": "ui",
+          "label": "按鈕與選單文字（進階）",
+          "file": "src/content/ui.json",
+          "fields": [
+            {
+              "name": "home",
+              "label": "選單：首頁",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "products",
+              "label": "選單：產品",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "solutions",
+              "label": "選單：解決方案",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "support",
+              "label": "選單：支援服務",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "about",
+              "label": "選單：關於",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "contact",
+              "label": "選單：聯絡我們",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "news",
+              "label": "選單：新聞與活動",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "quote",
+              "label": "按鈕：詢價",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "overview",
+              "label": "文字：總覽",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "learn",
+              "label": "連結：了解更多",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "view_all",
+              "label": "連結：查看全部",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "specs",
+              "label": "標題：產品規格",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "faq",
+              "label": "標題：常見問題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "applications",
+              "label": "標題：應用領域",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "related",
+              "label": "標題：相關產品",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "recommended",
+              "label": "標題：推薦產品",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "updated",
+              "label": "文字：最後更新",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "in_category",
+              "label": "標題：此分類產品",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "no_product",
+              "label": "分類沒有產品時的說明",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "download_ds",
+              "label": "按鈕：索取規格書",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "privacy",
+              "label": "連結：隱私權政策",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "sample",
+              "label": "頁尾：示範資料提示",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "cta_title",
+              "label": "頁面底部洽詢區：標題",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "cta_desc",
+              "label": "頁面底部洽詢區：說明",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "skip",
+              "label": "無障礙：跳到主要內容",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "menu",
+              "label": "無障礙：選單",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "tel",
+              "label": "文字：電話",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "fax",
+              "label": "文字：傳真",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "addr",
+              "label": "文字：地址",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "taxid",
+              "label": "文字：統一編號",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "email",
+              "label": "文字：Email",
+              "widget": "object",
+              "collapsed": false,
+              "summary": "{{fields.zh}}",
+              "fields": [
+                {
+                  "name": "zh",
+                  "label": "中文",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string",
+                  "required": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

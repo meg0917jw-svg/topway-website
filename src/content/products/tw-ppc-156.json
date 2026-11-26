@@ -1,0 +1,154 @@
+{
+  "published": true,
+  "order": 30,
+  "slug": "tw-ppc-156",
+  "model": "TW-PPC-156",
+  "cat": "panel-pcs",
+  "art": "p-panel",
+  "badge": "",
+  "kind": {
+    "zh": "15.6 吋觸控平板電腦",
+    "en": "15.6\" Panel PC"
+  },
+  "summary": {
+    "zh": "TW-PPC-156 是 15.6 吋工業觸控平板電腦，前面板達 IP65 防水防塵，採投射式電容觸控，可 VESA 或嵌入式安裝，適合機台人機介面與自助服務機。",
+    "en": "The TW-PPC-156 is a 15.6-inch industrial panel PC with an IP65 front panel, projected-capacitive touch and VESA or panel mounting, suited to machine HMIs and kiosks."
+  },
+  "key": [
+    {
+      "zh": "15.6 吋 1920 × 1080",
+      "en": "15.6\" 1920 × 1080"
+    },
+    {
+      "zh": "前面板 IP65",
+      "en": "IP65 front panel"
+    },
+    {
+      "zh": "投射式電容觸控",
+      "en": "P-CAP touch"
+    },
+    {
+      "zh": "VESA / 嵌入式安裝",
+      "en": "VESA / panel mount"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "zh": "螢幕",
+        "en": "Display"
+      },
+      "value": {
+        "zh": "15.6 吋 TFT LCD，1920 × 1080",
+        "en": "15.6\" TFT LCD, 1920 × 1080"
+      }
+    },
+    {
+      "label": {
+        "zh": "亮度",
+        "en": "Brightness"
+      },
+      "value": {
+        "zh": "400 nits（高亮度版選配）",
+        "en": "400 nits (high-brightness optional)"
+      }
+    },
+    {
+      "label": {
+        "zh": "觸控",
+        "en": "Touch"
+      },
+      "value": {
+        "zh": "投射式電容，10 點觸控",
+        "en": "Projected capacitive, 10-point"
+      }
+    },
+    {
+      "label": {
+        "zh": "防護等級",
+        "en": "Ingress Protection"
+      },
+      "value": {
+        "zh": "前面板 IP65",
+        "en": "IP65 front panel"
+      }
+    },
+    {
+      "label": {
+        "zh": "處理器",
+        "en": "Processor"
+      },
+      "value": {
+        "zh": "Intel® Celeron®（示範）",
+        "en": "Intel® Celeron® (sample)"
+      }
+    },
+    {
+      "label": {
+        "zh": "I/O",
+        "en": "I/O"
+      },
+      "value": {
+        "zh": "2× COM、4× USB、2× GbE",
+        "en": "2× COM, 4× USB, 2× GbE"
+      }
+    },
+    {
+      "label": {
+        "zh": "電源輸入",
+        "en": "Power Input"
+      },
+      "value": {
+        "zh": "12–24V DC",
+        "en": "12–24V DC"
+      }
+    },
+    {
+      "label": {
+        "zh": "安裝方式",
+        "en": "Mounting"
+      },
+      "value": {
+        "zh": "VESA 100、嵌入式",
+        "en": "VESA 100, panel mount"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "zh": "機台人機介面",
+      "en": "Machine HMI"
+    },
+    {
+      "zh": "自助點餐機",
+      "en": "Self-ordering kiosks"
+    },
+    {
+      "zh": "產線看板",
+      "en": "Production dashboards"
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "zh": "IP65 是什麼意思？",
+        "en": "What does IP65 mean?"
+      },
+      "a": {
+        "zh": "IP65 表示可完全防塵，並能承受各方向的噴水，前面板可以直接用水清潔。",
+        "en": "IP65 means fully dust-tight and protected against water jets from any direction, so the front panel can be washed down."
+      }
+    },
+    {
+      "q": {
+        "zh": "戴手套可以操作嗎？",
+        "en": "Does the touchscreen work with gloves?"
+      },
+      "a": {
+        "zh": "可依需求調整觸控參數支援手套操作，請在詢價時說明手套材質。",
+        "en": "Touch parameters can be tuned for glove use. Please tell us the glove material when requesting a quote."
+      }
+    }
+  ],
+  "image": ""
+}

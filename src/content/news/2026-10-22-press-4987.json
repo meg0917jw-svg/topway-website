@@ -1,0 +1,17 @@
+{
+  "published": true,
+  "date": "2026-10-22",
+  "type": "press",
+  "tag": {
+    "zh": "產品",
+    "en": "Product"
+  },
+  "title": {
+    "zh": "推出 TW-GW-200 工業 IoT 閘道器",
+    "en": "Introducing the TW-GW-200 Industrial IoT Gateway"
+  },
+  "body": {
+    "zh": "支援 Modbus 與 MQTT，可選配 LTE，協助工廠快速完成設備連網。",
+    "en": "Modbus and MQTT support with optional LTE for fast equipment connectivity."
+  }
+}

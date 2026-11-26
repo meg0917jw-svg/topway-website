@@ -1,0 +1,144 @@
+{
+  "published": true,
+  "order": 40,
+  "slug": "tw-gw-200",
+  "model": "TW-GW-200",
+  "cat": "iot-gateways",
+  "art": "p-gw",
+  "badge": "NEW",
+  "kind": {
+    "zh": "工業 IoT 閘道器",
+    "en": "Industrial IoT Gateway"
+  },
+  "summary": {
+    "zh": "TW-GW-200 是工業 IoT 閘道器，支援 Modbus 與 MQTT 協定、可選配 LTE 或 Wi-Fi 6，採 DIN 導軌安裝，用於把現場設備資料上傳到雲端或 MES 系統。",
+    "en": "The TW-GW-200 is an industrial IoT gateway with Modbus and MQTT support, optional LTE or Wi-Fi 6 and DIN-rail mounting, used to send field-device data to the cloud or MES."
+  },
+  "key": [
+    {
+      "zh": "Modbus RTU/TCP、MQTT",
+      "en": "Modbus RTU/TCP, MQTT"
+    },
+    {
+      "zh": "LTE / Wi-Fi 6 選配",
+      "en": "Optional LTE / Wi-Fi 6"
+    },
+    {
+      "zh": "DIN 導軌安裝",
+      "en": "DIN-rail mount"
+    },
+    {
+      "zh": "-20°C ~ 70°C",
+      "en": "-20°C to 70°C"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "zh": "處理器",
+        "en": "Processor"
+      },
+      "value": {
+        "zh": "ARM Cortex-A 系列（示範）",
+        "en": "ARM Cortex-A series (sample)"
+      }
+    },
+    {
+      "label": {
+        "zh": "通訊協定",
+        "en": "Protocols"
+      },
+      "value": {
+        "zh": "Modbus RTU/TCP、MQTT、OPC UA（選配）",
+        "en": "Modbus RTU/TCP, MQTT, OPC UA (optional)"
+      }
+    },
+    {
+      "label": {
+        "zh": "無線",
+        "en": "Wireless"
+      },
+      "value": {
+        "zh": "LTE Cat.4、Wi-Fi 6（選配）",
+        "en": "LTE Cat.4, Wi-Fi 6 (optional)"
+      }
+    },
+    {
+      "label": {
+        "zh": "I/O",
+        "en": "I/O"
+      },
+      "value": {
+        "zh": "2× RS-485、2× GbE、4× DI/DO",
+        "en": "2× RS-485, 2× GbE, 4× DI/DO"
+      }
+    },
+    {
+      "label": {
+        "zh": "電源輸入",
+        "en": "Power Input"
+      },
+      "value": {
+        "zh": "12–48V DC",
+        "en": "12–48V DC"
+      }
+    },
+    {
+      "label": {
+        "zh": "工作溫度",
+        "en": "Operating Temp."
+      },
+      "value": {
+        "zh": "-20°C ~ 70°C",
+        "en": "-20°C to 70°C"
+      }
+    },
+    {
+      "label": {
+        "zh": "安裝方式",
+        "en": "Mounting"
+      },
+      "value": {
+        "zh": "DIN 導軌",
+        "en": "DIN rail"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "zh": "設備連網",
+      "en": "Equipment connectivity"
+    },
+    {
+      "zh": "能源監控",
+      "en": "Energy monitoring"
+    },
+    {
+      "zh": "遠端維護",
+      "en": "Remote maintenance"
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "zh": "TW-GW-200 可以接哪些設備？",
+        "en": "Which devices can connect to the TW-GW-200?"
+      },
+      "a": {
+        "zh": "可連接支援 Modbus RTU（RS-485）或 Modbus TCP 的 PLC、電表與感測器，並透過 MQTT 上傳資料。",
+        "en": "Any PLC, meter or sensor that speaks Modbus RTU (RS-485) or Modbus TCP, with data published over MQTT."
+      }
+    },
+    {
+      "q": {
+        "zh": "沒有有線網路的地點可以使用嗎？",
+        "en": "Can it be used where there is no wired network?"
+      },
+      "a": {
+        "zh": "可以，選配 LTE 模組後可透過行動網路上傳資料。",
+        "en": "Yes. With the optional LTE module it sends data over the cellular network."
+      }
+    }
+  ],
+  "image": ""
+}

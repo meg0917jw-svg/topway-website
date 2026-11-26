@@ -1,0 +1,126 @@
+{
+  "home": {
+    "zh": "首頁",
+    "en": "Home"
+  },
+  "products": {
+    "zh": "產品",
+    "en": "Products"
+  },
+  "solutions": {
+    "zh": "解決方案",
+    "en": "Solutions"
+  },
+  "support": {
+    "zh": "支援服務",
+    "en": "Support"
+  },
+  "about": {
+    "zh": "關於佳緯",
+    "en": "About"
+  },
+  "contact": {
+    "zh": "聯絡我們",
+    "en": "Contact"
+  },
+  "news": {
+    "zh": "新聞與活動",
+    "en": "News & Events"
+  },
+  "quote": {
+    "zh": "詢價 / 洽詢",
+    "en": "Request a Quote"
+  },
+  "overview": {
+    "zh": "總覽",
+    "en": "Overview"
+  },
+  "learn": {
+    "zh": "了解更多 →",
+    "en": "Learn more →"
+  },
+  "view_all": {
+    "zh": "查看全部 →",
+    "en": "View all →"
+  },
+  "specs": {
+    "zh": "產品規格",
+    "en": "Specifications"
+  },
+  "faq": {
+    "zh": "常見問題",
+    "en": "Frequently Asked Questions"
+  },
+  "applications": {
+    "zh": "應用領域",
+    "en": "Applications"
+  },
+  "related": {
+    "zh": "相關產品",
+    "en": "Related Products"
+  },
+  "recommended": {
+    "zh": "推薦產品",
+    "en": "Recommended Products"
+  },
+  "updated": {
+    "zh": "最後更新",
+    "en": "Last updated"
+  },
+  "in_category": {
+    "zh": "此分類產品",
+    "en": "Products in this category"
+  },
+  "no_product": {
+    "zh": "此分類的產品資料整理中，歡迎直接與我們聯絡索取型錄與規格。",
+    "en": "Product listings for this category are being prepared. Contact us for the catalog and specifications."
+  },
+  "download_ds": {
+    "zh": "索取規格書",
+    "en": "Request Datasheet"
+  },
+  "privacy": {
+    "zh": "隱私權政策",
+    "en": "Privacy Policy"
+  },
+  "sample": {
+    "zh": "產品與新聞內容為示範資料",
+    "en": "Product and news content is sample data"
+  },
+  "cta_title": {
+    "zh": "有專案需求？讓我們的工程團隊協助您",
+    "en": "Have a project? Talk to our engineering team"
+  },
+  "cta_desc": {
+    "zh": "告訴我們您的應用情境與規格，我們會在 2 個工作天內回覆。",
+    "en": "Tell us your application and requirements, and we'll reply within 2 business days."
+  },
+  "skip": {
+    "zh": "跳到主要內容",
+    "en": "Skip to main content"
+  },
+  "menu": {
+    "zh": "選單",
+    "en": "Menu"
+  },
+  "tel": {
+    "zh": "電話",
+    "en": "Tel"
+  },
+  "fax": {
+    "zh": "傳真",
+    "en": "Fax"
+  },
+  "addr": {
+    "zh": "地址",
+    "en": "Address"
+  },
+  "taxid": {
+    "zh": "統一編號",
+    "en": "Tax ID"
+  },
+  "email": {
+    "zh": "Email",
+    "en": "Email"
+  }
+}

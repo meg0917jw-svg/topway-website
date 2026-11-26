@@ -1,0 +1,10 @@
+# Netlify 自動部署設定：每次在後台存檔，Netlify 會重新產生網站（約 1–2 分鐘）
+[build]
+  command = "python3 src/build.py"
+  publish = "site"
+
+# 後台頁面不要被搜尋引擎收錄
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

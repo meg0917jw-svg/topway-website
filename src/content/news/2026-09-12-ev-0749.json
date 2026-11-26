@@ -1,0 +1,17 @@
+{
+  "published": true,
+  "date": "2026-09-12",
+  "type": "ev",
+  "tag": {
+    "zh": "活動",
+    "en": "Event"
+  },
+  "title": {
+    "zh": "邊緣 AI 應用線上研討會報名開放",
+    "en": "Registration open: Edge AI applications webinar"
+  },
+  "body": {
+    "zh": "分享機器視覺檢測的硬體選型重點。",
+    "en": "Covering hardware selection for machine-vision inspection."
+  }
+}

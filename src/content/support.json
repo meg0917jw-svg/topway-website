@@ -1,0 +1,82 @@
+{
+  "title": {
+    "zh": "技術支援｜下載、保固與 RMA 維修",
+    "en": "Support | Downloads, Warranty & RMA"
+  },
+  "desc": {
+    "zh": "佳緯電子技術支援：規格書與驅動程式下載、保固政策、RMA 維修申請流程與常見問題。",
+    "en": "TOPWAY support: datasheets and drivers, warranty policy, RMA repair process and FAQ."
+  },
+  "h1": {
+    "zh": "技術支援",
+    "en": "Technical Support"
+  },
+  "answer": {
+    "zh": "需要規格書、驅動程式或維修服務時，請透過聯絡表單或電話 +886-2-8227-9266 與佳緯電子聯絡，並提供產品型號與序號，工程師會在 2 個工作天內回覆。",
+    "en": "For datasheets, drivers or repairs, contact TOPWAY through the contact form or at +886-2-8227-9266 with your model and serial number. An engineer will reply within 2 business days."
+  },
+  "rma_h": {
+    "zh": "RMA 維修流程",
+    "en": "RMA Repair Process"
+  },
+  "rma": [
+    {
+      "zh": "填寫聯絡表單，選擇「維修 / RMA」，附上型號、序號與故障描述。",
+      "en": "Submit the contact form, choose \"Repair / RMA\" and include the model, serial number and fault description."
+    },
+    {
+      "zh": "我們會在 2 個工作天內提供 RMA 編號與寄送說明。",
+      "en": "We send an RMA number and shipping instructions within 2 business days."
+    },
+    {
+      "zh": "產品寄回後進行檢測，並回報維修內容與費用（保固內免費）。",
+      "en": "We inspect the unit and report the repair and cost (free under warranty)."
+    },
+    {
+      "zh": "維修完成後寄回，並附上測試報告。",
+      "en": "The repaired unit is returned with a test report."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "zh": "產品保固多久？",
+        "en": "How long is the warranty?"
+      },
+      "a": {
+        "zh": "標準產品保固 2 年（示範），客製化專案依合約約定。",
+        "en": "Standard products carry a 2-year warranty (sample). Custom projects follow the contract terms."
+      }
+    },
+    {
+      "q": {
+        "zh": "可以索取規格書或 3D 圖檔嗎？",
+        "en": "Can I get datasheets or 3D drawings?"
+      },
+      "a": {
+        "zh": "可以，請在聯絡表單註明型號與需要的檔案類型。",
+        "en": "Yes. Note the model and file type you need in the contact form."
+      }
+    },
+    {
+      "q": {
+        "zh": "有提供樣品測試嗎？",
+        "en": "Do you provide evaluation samples?"
+      },
+      "a": {
+        "zh": "專案評估階段可提供樣品借測，請與業務聯絡。",
+        "en": "Evaluation samples are available for qualified projects. Please contact sales."
+      }
+    },
+    {
+      "q": {
+        "zh": "最小訂購量（MOQ）是多少？",
+        "en": "What is the minimum order quantity (MOQ)?"
+      },
+      "a": {
+        "zh": "標準品無最小訂購量；客製化專案依設計內容而定。",
+        "en": "Standard products have no MOQ. Custom projects depend on the design."
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "solutions": [
+    {
+      "slug": "smart-manufacturing",
+      "art": "p-board",
+      "name": {
+        "zh": "智慧製造",
+        "en": "Smart Manufacturing"
+      },
+      "h1": {
+        "zh": "智慧製造解決方案：設備連網與機器視覺檢測",
+        "en": "Smart Manufacturing: Connected Equipment and Machine-Vision Inspection"
+      },
+      "answer": {
+        "zh": "佳緯電子的智慧製造方案以 IoT 閘道器收集機台資料、以邊緣 AI 電腦執行影像瑕疵檢測，並把結果回傳 MES 系統，協助工廠即時掌握產線狀態。",
+        "en": "TOPWAY's smart manufacturing solution uses IoT gateways to collect machine data and edge AI computers to inspect defects, feeding results back to the MES so factories see line status in real time."
+      },
+      "challenge": {
+        "zh": "許多工廠的機台來自不同廠牌、通訊協定不一，資料分散；人工目檢則容易疲勞漏檢。",
+        "en": "Many factories run machines from different brands with different protocols, leaving data scattered, while manual visual inspection is prone to fatigue and misses."
+      },
+      "points": [
+        {
+          "zh": "設備狀態即時監控",
+          "en": "Real-time equipment monitoring"
+        },
+        {
+          "zh": "AOI 影像瑕疵檢測",
+          "en": "AOI defect inspection"
+        },
+        {
+          "zh": "MES 系統串接",
+          "en": "MES integration"
+        }
+      ],
+      "products": [
+        "tw-gw-200",
+        "tw-box-510"
+      ]
+    },
+    {
+      "slug": "smart-retail",
+      "art": "p-panel",
+      "name": {
+        "zh": "智慧零售",
+        "en": "Smart Retail"
+      },
+      "h1": {
+        "zh": "智慧零售解決方案：自助服務機與數位看板",
+        "en": "Smart Retail: Self-Service Kiosks and Digital Signage"
+      },
+      "answer": {
+        "zh": "佳緯電子提供觸控平板電腦與嵌入式主機板，用於自助點餐機、資訊看板與客流分析，協助門市減少排隊並提升服務效率。",
+        "en": "TOPWAY supplies panel PCs and embedded boards for self-ordering kiosks, digital signage and footfall analytics, helping stores cut queues and serve customers faster."
+      },
+      "challenge": {
+        "zh": "門市尖峰時段人力不足，消費型平板又不耐長時間使用與頻繁觸控。",
+        "en": "Stores are short-staffed at peak hours, and consumer tablets do not hold up to all-day use and constant touch."
+      },
+      "points": [
+        {
+          "zh": "自助點餐機 Kiosk",
+          "en": "Self-ordering kiosks"
+        },
+        {
+          "zh": "多螢幕數位看板",
+          "en": "Multi-screen signage"
+        },
+        {
+          "zh": "客流與熱區分析",
+          "en": "Footfall and heat-map analytics"
+        }
+      ],
+      "products": [
+        "tw-ppc-156",
+        "tw-mb-it7"
+      ]
+    },
+    {
+      "slug": "smart-transportation",
+      "art": "p-box",
+      "name": {
+        "zh": "智慧交通",
+        "en": "Smart Transportation"
+      },
+      "h1": {
+        "zh": "智慧交通解決方案：車載與路側運算",
+        "en": "Smart Transportation: In-Vehicle and Roadside Computing"
+      },
+      "answer": {
+        "zh": "佳緯電子的寬電壓、抗震動嵌入式電腦可用於車載影像監控、車牌辨識與路口資料收集，在車輛電源不穩與震動環境中穩定運作。",
+        "en": "TOPWAY's wide-voltage, vibration-resistant embedded PCs run in-vehicle video surveillance, license plate recognition and roadside data collection despite unstable vehicle power and constant vibration."
+      },
+      "challenge": {
+        "zh": "車輛電源電壓波動大、行駛中持續震動，一般電腦容易當機或損壞。",
+        "en": "Vehicle power fluctuates and vibration is constant, which crashes or damages ordinary computers."
+      },
+      "points": [
+        {
+          "zh": "車載 NVR 與監控",
+          "en": "In-vehicle NVR"
+        },
+        {
+          "zh": "車牌辨識 LPR",
+          "en": "License plate recognition"
+        },
+        {
+          "zh": "點火延遲開關機",
+          "en": "Ignition power control"
+        }
+      ],
+      "products": [
+        "tw-box-510",
+        "tw-gw-200"
+      ]
+    },
+    {
+      "slug": "medical",
+      "art": "p-gw",
+      "name": {
+        "zh": "醫療設備",
+        "en": "Medical"
+      },
+      "h1": {
+        "zh": "醫療設備解決方案：長期供貨的嵌入式平台",
+        "en": "Medical Devices: Long-Lifecycle Embedded Platforms"
+      },
+      "answer": {
+        "zh": "佳緯電子為醫療設備廠商提供長期供貨的嵌入式主機板與客製化機構設計，並控管版本變更，降低設備重新驗證的成本。",
+        "en": "TOPWAY provides medical device makers with long-lifecycle embedded boards and custom enclosures, with controlled revisions that reduce requalification costs."
+      },
+      "challenge": {
+        "zh": "醫療設備認證時間長，若主機板停產或改版，就必須重新驗證，成本很高。",
+        "en": "Medical certification takes a long time, and a discontinued or revised board forces costly requalification."
+      },
+      "points": [
+        {
+          "zh": "長期供貨與版本控管",
+          "en": "Longevity and revision control"
+        },
+        {
+          "zh": "低噪音無風扇設計",
+          "en": "Quiet fanless design"
+        },
+        {
+          "zh": "客製化 I/O",
+          "en": "Custom I/O"
+        }
+      ],
+      "products": [
+        "tw-mb-it7",
+        "tw-ppc-156"
+      ]
+    }
+  ]
+}
